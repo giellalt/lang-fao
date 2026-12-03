@@ -6,7 +6,7 @@
 
 {% include language-badges.html glottolog_id="faro1244" %}
 
-Center location data taken from [Glottolog](https://glottolog.org/). Area extent is local data. Both can be adjusted if wrong - file a pull request!
+Center location data taken from [Glottolog](https://glottolog.org/). 
 
 </div>
 
@@ -36,7 +36,7 @@ For a presentation, see
 - [Accuracy report (for developers)](typosreport/index.html)
 
 ### Linguistic resources
-- [Faroese online tagged corpus](http://gtweb.uit.no/f_korp/?mode=fao#?lang=nb&stats_reduce=word&cqp=%5B%5D) (25 mill words), cf. also the [documentation](https://giellalt.github.io/lang/common/Korp_usage.html) for how to search with it
+- [Faroese online tagged corpus](http://gtweb.uit.no/korp/fao/) (25 mill words), cf. also the [documentation](https://giellalt.github.io/lang/common/Korp_usage.html) for how to search with it
 - The corpus texts for download: [original documents](https://github.com/giellalt/corpus-fao-orig) or [converted text](https://github.com/giellalt/corpus-fao)
 - [Faroese linguistic tools](https://giellatekno.uit.no/cgi/index.fao.eng.html) for online morphological or syntactic analysis
 - [Faroese downloadable parser (tagger)](https://giellalt.github.io/ling/LinguisticAnalysis.html)

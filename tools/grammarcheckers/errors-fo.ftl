@@ -2,45 +2,44 @@
 # Generated from XML by xml-conv
 
 ## Default patterns: re:lex-.*, id:unreal-girjji
-real-word-error = Skrivefeil
-    .desc = Ordet {$1} eksisterer, men akkurat her passar det kanskje ikkje så godt.
+real-word-error = Skrivivilla
+    .desc = Orðið {$1} er til, men júst her hóskar tað kanska ikki so væl.
 
-msyn-sup-sg1 = Første person heller enn supinum.
-    .desc = Forma {$1} kjem etter 'eg', og bør sannsynlegvis slutte på -i og ikkje -ð.
+msyn-sup-sg1 = Fyrsti persónur heldur enn supinum.
+    .desc = Sagnorðsformurin {$1} kemur eftir 'eg' og eigur helst at enda við -i og ikki við -ð.
 
-msyn-imppl-sg1 = Første person heller enn imperativ plural.
-    .desc = Forma {$1} kjem etter 'eg', og bør sannsynlegvis slutte på -i og ikkje -ð.
+msyn-imppl-sg1 = Fyrsti persónur heldur enn boðsháttur í fleirtali.
+    .desc = Sagnorðsformurin {$1} kemur eftir 'eg' og eigur helst at enda við -i og ikki við -ð.
 
-msyn-prfptc-sg1 = Første person heller enn partisipp.
-    .desc = Forma {$1} kjem etter 'eg', og bør sannsynlegvis slutte på "-i".
+msyn-prfptc-sg1 = Fyrsti persónur heldur enn lýsingarháttur.
+    .desc = Sagnorðsformurin {$1} kemur eftir 'eg' og eigur helst at enda við -i.
 
-msyn-sup-inf = Infinitiv heller enn supinum.
-    .desc = Forma {$1} kjem etter eit modalverb, og bør sannsynlegvis slutte på "-a".
+msyn-sup-inf = Navnháttur heldur enn supinum.
+    .desc = Sagnorðsformurin {$1} kemur eftir eitt háttarsagnorð og eigur helst at enda við -a.
 
-msyn-supsup-supinf = Infinitiv heller enn supinum.
-    .desc = Forma {$1} kjem etter ei supinumsform, her {$2}, og bør sannsynlegvis slutte på "-a".
+msyn-supsup-supinf = Navnháttur heldur enn supinum.
+    .desc = Sagnorðsformurin {$1} kemur eftir einum supinumformi, her {$2}, og eigur helst at enda við -a.
 
-msyn-sup-prspl = Fleirtalsform heller enn supinum
-    .desc = Verbforma {$1} kjem etter 'vit', og bør sannsynlegvis slutte på "-a" og ikkje på "-ð".
+msyn-sup-prspl = Fleirtalsformur heldur enn supinum
+    .desc = Sagnorðsformurin {$1} kemur eftir 'vit' og eigur helst at enda við -a og ikki við -ð.
 
-msyn-inf-sup = Supinum heller enn fleirtalsform
-    .desc = Verbforma {$1} kjem etter 'hava', og bør sannsynlegvis slutte på "-ð" og ikkje på "-a".
+msyn-inf-sup = Supinum heldur enn fleirtalsformur
+    .desc = Sagnorðsformurin {$1} kemur eftir 'hava' og eigur helst at enda við -ð og ikki við -a.
 
-msyn-nsg-npl = Substantiv i fleirtal etter talord
-    .desc = Viss substantivet {$1} står etter eit talord, som {$2}, skal det stå i fleirtal
+msyn-nsg-npl = Navnorð í fleirtali eftir talorð
+    .desc = Stendur navnorðið {$1} eftir einum talorði, sum til dømis {$2}, skal tað standa í fleirtali.
 
-lex-ta-tad = Ordval
-    .desc = Når du skriv {$1} som eit formelt subjekt skal du skrive tað og ikkje ta
+lex-ta-tad = Orðaval
+    .desc = Tá ið tú brúkar {$1} sum formligt grundlið, skalt tú skriva 'tað' heldur enn 'ta'.
 
-lex-lat-laet = Ordval
-    .desc = Forma 'let' kan lett bli forveksla med 'læt' som preteritum av láta.
+lex-lat-laet = Orðaval
+    .desc = Lætt er at blanda formin 'let' saman við 'læt', sum er tátíðarformur av 'láta'.
 
-lex-liti-litid = 'lítið' heller enn 'liti'.
-    .desc = Forma {$1} er eit verb, her ser det ut til å passe betre med adjektivet 'lítið'.
+lex-liti-litid = 'lítið' heldur enn 'liti'.
+    .desc = Formurin {$1} er eitt sagnorð, men her hóskar lýsingarorðið 'lítið' helst betur.
 
-typo = Skrivefeil
-    .desc = Dette ordet står ikkje i ordlista
+typo = Skrivivilla
+    .desc = Hetta orðið stendur ikki í orðalistanum.
 
-ellipsis = [Missing title for fo]
-    .desc = [Missing description for fo]
-
+ellipsis = Trípunktur
+    .desc = Tú hevur skrivað trý punktum, {$1}. Her hevði verið betri at brúkt trípunktin (…).
